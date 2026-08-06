@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Vighnesh
 
-💻 Integration Developer turned AI builder  
+💻 Integration Developer  
 🔗 Experienced in webMethods & enterprise integrations  
 🚀 Now exploring AI systems and intelligent workflows automation  
 
