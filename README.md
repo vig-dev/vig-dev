@@ -50,22 +50,30 @@ automated API tests.
 
 ---
 
+
 ## 🛠️ Tech Stack
 
 **Integration & Middleware**
 <br>
 ![IBM webMethods](https://img.shields.io/badge/IBM%20webMethods-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
+![Integration Server](https://img.shields.io/badge/Integration%20Server-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
+![Universal Messaging](https://img.shields.io/badge/Universal%20Messaging-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![JMS](https://img.shields.io/badge/JMS-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Universal Messaging](https://img.shields.io/badge/Universal%20Messaging-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
+![JDBC Adapters](https://img.shields.io/badge/JDBC%20Adapters-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
 
-**APIs & Web Services**
+**APIs, Web Services & Data Formats**
 <br>
 ![REST](https://img.shields.io/badge/REST-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
 ![SOAP](https://img.shields.io/badge/SOAP%20%2F%20WSDL-6E4C9F?style=for-the-badge&logo=xml&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Apigee](https://img.shields.io/badge/Google%20Apigee-4285F4?style=for-the-badge&logo=apigee&logoColor=white)
+![Apigee](https://img.shields.io/badge/Google%20Apigee-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+![XML](https://img.shields.io/badge/XML-FF6600?style=for-the-badge&logo=xml&logoColor=white)
+![OAuth2](https://img.shields.io/badge/OAuth%202-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![SoapUI](https://img.shields.io/badge/SoapUI-6CB33F?style=for-the-badge&logo=smartthings&logoColor=white)
 
 **Languages & Frameworks**
 <br>
@@ -76,12 +84,13 @@ automated API tests.
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-**AI**
+**AI & Developer Tools**
 <br>
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 **Databases**
 <br>
@@ -89,8 +98,10 @@ automated API tests.
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
-**DevOps & Tools**
+**Cloud, DevOps & Tools**
 <br>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -101,6 +112,7 @@ automated API tests.
 ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white)
 
 ---
+
 
 
 ## 🎓 Education
