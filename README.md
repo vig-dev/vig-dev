@@ -2,8 +2,12 @@
 <p align="center"><i>I build systems that connect, analyze and talk to each other: APIs, integrations and AI-powered tools.</i></p>
 
 <p align="center">
-  <a href="[https://www.linkedin.com/in/vighnesh-devane/]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:[vighnesh.devane.work@gmail.com]"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/vighnesh-devane/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:vighnesh.devane.work@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 ---
@@ -20,7 +24,7 @@ I hold an **M.Tech in Software Engineering (Full-Stack Engineering) from BITS Pi
 Beyond work, I build projects around **AI, APIs and developer tooling**, because I
 learn best by shipping.
 
-- 🔭 Working on: [current project]
+- 🔭 Working on: Governed Knowledge Tools for AI Agents
 - 🌱 Exploring: API gateways, RAG and LLM applications, cloud platforms
 - 💬 Ask me about: API design, integration patterns, building with LLMs
 
@@ -98,13 +102,47 @@ automated API tests.
 
 ---
 
-## 🎓 Education & Certifications
 
-- **M.Tech, Software Engineering**, BITS Pilani (2024–2026)
-- **B.E., Electronics Engineering**, DY Patil's Ramrao Adik Institute of Technology (2017–2021)
-- Software AG Certified webMethods Integration Associate
-- IBM Certified webMethods Integration Essentials
-- Google Cloud Apigee (API Design & Developing APIs) • AWS Academy Cloud Foundations • Microsoft MTA: Python
+## 🎓 Education
+
+<p>
+  <img src="https://www.google.com/s2/favicons?domain=bits-pilani.ac.in&sz=64" width="24" align="center"/>
+  &nbsp; M.Tech, Software Engineering — BITS Pilani
+</p>
+
+<p>
+  <img src="https://www.google.com/s2/favicons?domain=dypatil.edu&sz=64" width="24" align="center"/>
+  &nbsp; B.E., Electronics Engineering — DY Patil RAIT, Mumbai University
+</p>
+
+---
+
+## 🏅 Certifications
+
+<p>
+  <img src="https://www.google.com/s2/favicons?domain=softwareag.com&sz=64" width="24" align="center"/>
+  &nbsp; Software AG Certified — webMethods Integration Associate
+</p>
+
+<p>
+  <img src="https://www.google.com/s2/favicons?domain=ibm.com&sz=64" width="24" align="center"/>
+  &nbsp; IBM Certified — webMethods Integration Essentials
+</p>
+
+<p>
+  <img src="https://www.google.com/s2/favicons?domain=cloud.google.com&sz=64" width="24" align="center"/>
+  &nbsp; Google Cloud — Apigee (API Design & Developing APIs)
+</p>
+
+<p>
+  <img src="https://www.google.com/s2/favicons?domain=aws.amazon.com&sz=64" width="24" align="center"/>
+  &nbsp; AWS Academy — Cloud Foundations
+</p>
+
+<p>
+  <img src="https://www.google.com/s2/favicons?domain=microsoft.com&sz=64" width="24" align="center"/>
+  &nbsp; Microsoft — MTA: Python
+</p>
 
 ---
 
