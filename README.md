@@ -14,7 +14,7 @@
 
 ## 👋 About Me
 
-I'm a software engineer with **5+ years of experience** building and supporting
+I'm a software engineer with years of experience in building
 enterprise integrations: REST/SOAP services, messaging and data pipelines across
 large business systems. I enjoy turning complex, real-world problems into clean,
 reliable solutions, and I've resolved critical production incidents through root
